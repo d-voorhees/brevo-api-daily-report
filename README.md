@@ -8,7 +8,7 @@ This repository runs the Brevo Daily Report on a schedule.
 
 For the reasoning behind the timezone handling and the pagination approach, see the [companion blog post](https://dvoorhees.com/2026/08/10/building-a-dst-safe-nightly-brevo-email-report-with-github-actions/).
 
-Current version: **1.2.0**. See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+Current version: **1.2.0**. The [CHANGELOG.md](CHANGELOG.md) shows what changed in each release. 
 
 ## What it does
 
